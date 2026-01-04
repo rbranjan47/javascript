@@ -470,3 +470,13 @@ In below code, at the end of function attach an event that changes color from re
     header.style.color = 'blue'
   })
 })();
+
+
+/*                            Hoisted              Initial Value           Scope
+   1.  Function Declaration     Yes                 Function Object        Entire Scope
+   2.  Function Exp/Arrow       No                  Undefined              Block Scope
+   3.  Variable (var)           No                  Undefined              Function Scope
+   4.  let/const                No                 Not Initialised         Block Scope
+                      (yes, but not in practice)   (TDZ- Temporal Dead Zone)
+*/
+

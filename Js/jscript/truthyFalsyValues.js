@@ -8,4 +8,3 @@ console.log(Boolean(undefined)); //false
 console.log(Boolean(null)); //false
 console.log(Boolean('String')); //true
 console.log(Boolean({})); //true
-33

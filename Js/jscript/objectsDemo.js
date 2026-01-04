@@ -2,7 +2,7 @@
 All Javascripts values are Objects, i.e.
 Booleans can be Object (if defined with new Keywords)
 Numbers can be Object (if defined with new Keywords)
-Strngs can be Object (if defined with new Keywords)
+Strings can be Object (if defined with new Keywords)
 Maths always a Object
 Dates always a Object
 Regular expressions always a Object
