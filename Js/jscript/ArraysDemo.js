@@ -282,7 +282,7 @@ console.log("Result: ", movement05arr03_map_filter_reduceChanining);
 
 
 
-//Coding Challenge - aVERAGE OF DATA1 & DATA2, USING ARROW FUNCTION
+//Coding Challenge - AVERAGE OF DATA1 & DATA2, USING ARROW FUNCTION
 const data1 = [5, 2, 4, 1, 15, 8, 3];
 const dataAvg = data1.reduce((acc, startValue) => acc + startValue, 0) / data1.length;
 console.log(dataAvg);
@@ -320,6 +320,11 @@ console.log(arr03.findIndex(x => x > 5)); //5, as 6 is the element at 5th Positi
                - also acceps Callback function 
 
 */
+console,log(arr03);  //const arr03 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
+console.log(arr03.findLast(x => x > 5)); //9 from last 9 > 5
+
+console.log(arr03);  //const arr03 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
+console.log(arr03.findLast(x => x > 5)); //9 from last 9 > 5
 
 console.log(arr03);  //const arr03 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9]
 console.log(arr03.findLast(x => x > 5)); //9 from last 9 > 5
