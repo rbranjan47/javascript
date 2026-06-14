@@ -20,6 +20,8 @@ except primitives Values i.e.:
           bigint
 */
 
+import { createPerson, personToObject, createEmployee, employeeInfo } from './classDemo.js';
+
 //Array, order MUST matter when we retrive/get
 const personArray = [
   'John Tan',
@@ -52,6 +54,14 @@ console.log(personObjects['firstname']);
 
 const nameKey = 'name';
 console.log(personObjects['first' + nameKey]);
+
+// Example: build an object using a class helper from classDemo.js
+const importedPerson = createPerson('Anna', 'Lee', 22);
+const importedPersonObj = personToObject(importedPerson);
+console.log('Imported person object:', importedPersonObj);
+
+const importedEmployee = createEmployee('Tom', 'Green', 29, 'Developer');
+console.log('Imported employee info:', employeeInfo(importedEmployee));
 
 /*-----------------Objects Methods-----------------*/
 /* this keyword refers 
