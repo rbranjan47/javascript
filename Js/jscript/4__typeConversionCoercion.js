@@ -1,4 +1,6 @@
 //TYPE CONVERSION
+// > Type conversion is the process of converting a value from one data type to another data type.
+
 
 let thisYear = '2023';
 

@@ -1,3 +1,10 @@
+// if else statement
+// if (condition) {
+//   // code to be executed if condition is true
+// } else {
+//   // code to be executed if condition is false
+// }
+
 const age = 20;
 const isReallyOld = age >= 18;
 const actualAge = age - 18;

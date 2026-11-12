@@ -105,7 +105,10 @@ Example: 👇
 */
 
 /* ---------------TDZ(TEMPORAL DEAD ZONE)--------------- 
-    > execution, where JS variables declared with let and const but cannot be accessed or assigned any value.
+    > TDZ is the time between the creation of a variable and its initialization.
+    > TDZ is the time when a variable is in scope but not yet declared.
+    > TDZ is the time when a variable is in scope but not yet initialized.
+    > TDZ is the time when a variable is in scope but not yet assigned a value.
 
     Example: 👇
 */
@@ -146,23 +149,14 @@ const multiplication = (a, b) => {
 };
 
 /*  ----------------- THIS Keyword -----------------
-    > special variable that is created for every execution context(every function)
+    THIS keyword is a special variable that is created for every execution context. 
+    It is a reference to the object that is executing the current function.
 
-    > IN STRICT MODE, THIS is UNDEFINED
-
-    > this -> is not a static. 
-           -> It depends on HOW function is called. 
-           -> Its values assigned when the function is actually called.
-
-    > Method 👉 this = < Onject that is calling the Method>
-
-    > Simple Function call 👉 this = Undefined
-
-    > Arrow Functions 👉 this  = <this of surrounding function(lexical this)>
-
-    > Event Listener 👉 this = <DOM element that the handler is attched to>
-
-    > this NOT point to Function itslef, and also NOT to its variable Environment.
+    
+    > In Global Scope, this keyword points to the window object.
+    > In Regular Function, this keyword points to undefined in strict mode and window object in non-strict mode.
+    > In Arrow Function, this keyword points to the parent scope of the function.
+    > In Object Method, this keyword points to the object that is calling the method.
 */
 
 console.log(this); //called parent object i.e. window

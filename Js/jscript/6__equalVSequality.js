@@ -1,3 +1,8 @@
+// Equal vs Equality
+// > Equal(=) is used for assignment. This use to assign a value to a variable.
+// > Equality(==) is used for comparison i.e checking if two values are equal after type conversion
+// > Strict Equality(===) is used for comparison i.e checking if two values are equal without type conversion
+
 //single equal(=) > Use to assignment
 let a = 25;
 let b;

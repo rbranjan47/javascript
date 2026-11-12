@@ -10,12 +10,16 @@ Operators: to perform operations. Like:
 */
 
 // > Arithematic
+// +, -, *, /, %, ++, --, **
+
 const a = 55;
 const b = 45;
 console.log(a + b);
 console.log(a - b);
 
 // > Assignment
+// =, +=, -=, *=, /=, %=, **=
+
 var valueFirst = 'Hey, Good Morning';
 var valueSecond;
 
@@ -36,6 +40,8 @@ x -= 3;
 console.log(x);
 
 //Comparison
+// ==, ===, !=, !==, >, <, >=, <=
+
 let sarahAge = 20;
 let johnAge = 30;
 console.log(sarahAge > johnAge); //false
@@ -48,6 +54,8 @@ let p = (q = 30 - 20 - 5);
 console.log(p, q);
 
 //Ternary/Conditional Operator
+// condition ? true : false
+
 const age = 15;
 age >= 25
   ? console.log('Ready to Drive Bike 🚵')

@@ -1,4 +1,5 @@
-//function is a block of keywords
+// function is a block of code designed to perform a particular task.
+// function is executed when "something" invokes it (calls it).
 
 'use strict';
 
@@ -20,13 +21,15 @@ function fruitProcessing(apple, grapes, oranges) {
 
 
 const totalFruits = fruitProcessing(10, 20, 30);
-console.log(`Total Fruits : ${totalFruits}`);
+console.log(`Total Fruits : ${totalFruits}`); 
 
 
 
 //Function ---> Declaration vs Expressions
 
-/*Declarations */
+/*Declarations */ 
+// Function Declaration: function name(){}  > can be called before it is defined in code (called Hoisting)
+
 function calculateAge(birthYear) {
   return 2023 - birthYear;
 }
@@ -34,6 +37,9 @@ function calculateAge(birthYear) {
 console.log(calculateAge(1997));
 
 /*Expression */
+// Function Expression: const name = function(){}  > can not be called before it is defined in code (not Hoisting)
+// This is best practice to use Function Expression, as here write function first and then call it, so that we can avoid any error in code
+
 const calculateAge2 = function (birthYears) {
   return 2023 - birthYears;
 };
@@ -44,6 +50,10 @@ console.log(`Current Age: ${age2}`);
 
 
 //ARROW FUNCTION ()=>{}
+// In JS, Arrow functions are a more concise syntax for writing function expressions.
+// They are often used for short functions and callbacks. 
+// Arrow functions do not have their own 'this' context, which can be useful in certain situations.
+
 const calculatedAge = (birthYearss, currentYear) => {
   return currentYear - birthYearss;
 };
@@ -54,7 +64,14 @@ console.log('Calculated Age: ' + calculatedAge(1997, 2024));
 
 
 
-//FUNCTION CALLING ANOTHER FUNCTION
+// NESTED FUNCTIONS- FUNCTION CALLING ANOTHER FUNCTION
+// > A function can call another function, and this is known as a nested function call.
+// > This is useful for breaking down complex problems into smaller, manageable tasks.
+// > In the below example, we have a function that processes fruits, and it calls another function to cut the fruits into pieces.
+// > This demonstrates how functions can work together to achieve a larger goal.
+// > In the below example, we have a function that processes fruits, and it calls another function to cut the fruits into pieces.
+// > This demonstrates how functions can work together to achieve a larger goal.
+
 function fruitCuttingMachine(fruitInput) {
   return fruitInput * 4;
 }
