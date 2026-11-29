@@ -62,11 +62,17 @@ Set.prototype.interSection = function(otherSet){
         return interSectionSet;
 };
 
+// INTERSECTION OF TWO SETS
+// Intersections returns a new set with elements that are present in both sets.
+// Example: set1 = {a ,b, c} 
+//      and set2 = {b, c, d} 
+// then intersection of set1 and set2 is {b, c}
+
 let set1 = new Set([10, 20, 30, 40, 50, 60, 70, 80]);
 let set2 = new Set([11, 22, 33, 44, 55, 66, 77, 50]);
 
 let intersectionSetChecked = set1.interSection(set2);
-console.log(...intersectionSetChecked);
+console.log(...intersectionSetChecked); // { 50 }
 
 // >>>>>>>>>>>>>>>>>>>>>>>>>>>>>> FOR EACH IN MAP <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
 
